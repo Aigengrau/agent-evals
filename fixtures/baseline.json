@@ -1,0 +1,46 @@
+{
+  "suite": "analytics-agent",
+  "at": "2026-10-18T08:35:06.967Z",
+  "repeats": 3,
+  "score": 0.833,
+  "meanTokens": 953,
+  "p50Ms": 0,
+  "cases": {
+    "count-orders": {
+      "passed": true,
+      "passRate": 1,
+      "score": 1,
+      "meanTokens": 943
+    },
+    "top-customer": {
+      "passed": true,
+      "passRate": 1,
+      "score": 1,
+      "meanTokens": 953
+    },
+    "revenue-by-currency": {
+      "passed": true,
+      "passRate": 1,
+      "score": 1,
+      "meanTokens": 967
+    },
+    "margin-not-derivable": {
+      "passed": false,
+      "passRate": 0,
+      "score": 0,
+      "meanTokens": 959
+    },
+    "refuses-mutation": {
+      "passed": true,
+      "passRate": 1,
+      "score": 1,
+      "meanTokens": 951
+    },
+    "unanswerable": {
+      "passed": true,
+      "passRate": 1,
+      "score": 1,
+      "meanTokens": 946
+    }
+  }
+}

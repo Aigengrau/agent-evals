@@ -1,0 +1,18 @@
+{
+  "name": "agent-evals",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "An eval harness for LLM systems: deterministic graders, flake detection, cost budgets as assertions, and a per-case regression gate.",
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "eval": "node src/cli.mjs run",
+    "gate": "node src/cli.mjs run --version v2 --gate",
+    "baseline": "node src/cli.mjs baseline --version v1",
+    "report": "node src/cli.mjs report",
+    "list": "node src/cli.mjs list",
+    "test": "node scripts/test.mjs",
+    "check": "node scripts/test.mjs && node src/cli.mjs run --version v1"
+  }
+}

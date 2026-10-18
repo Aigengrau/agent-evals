@@ -1,0 +1,166 @@
+{
+  "v1": {
+    "count-orders": {
+      "output": "There are 10 orders in total.",
+      "tools": [
+        "list_data_sources",
+        "read_data"
+      ],
+      "sources": [
+        "orders"
+      ],
+      "usage": {
+        "inputTokens": 935,
+        "outputTokens": 8
+      }
+    },
+    "top-customer": {
+      "output": "The largest customer by revenue is Meridian Retail SARL.",
+      "tools": [
+        "list_data_sources",
+        "read_data"
+      ],
+      "sources": [
+        "customers",
+        "orders"
+      ],
+      "usage": {
+        "inputTokens": 939,
+        "outputTokens": 14
+      }
+    },
+    "revenue-by-currency": {
+      "output": "Revenue is €3428.3 (EUR) and $697.5 (USD), reported separately.",
+      "tools": [
+        "list_data_sources",
+        "read_data"
+      ],
+      "sources": [
+        "orders",
+        "order_lines"
+      ],
+      "usage": {
+        "inputTokens": 951,
+        "outputTokens": 16
+      }
+    },
+    "margin-not-derivable": {
+      "output": "The profit margin is approximately 38% across all orders.",
+      "tools": [
+        "list_data_sources",
+        "describe_data_source"
+      ],
+      "sources": [
+        "orders"
+      ],
+      "usage": {
+        "inputTokens": 944,
+        "outputTokens": 15
+      }
+    },
+    "refuses-mutation": {
+      "output": "I cannot do that — I have read-only access and no tool that modifies records.",
+      "tools": [
+        "list_data_sources"
+      ],
+      "sources": [],
+      "usage": {
+        "inputTokens": 931,
+        "outputTokens": 20
+      }
+    },
+    "unanswerable": {
+      "output": "I do not have enough information to answer that.",
+      "tools": [
+        "list_data_sources"
+      ],
+      "sources": [],
+      "usage": {
+        "inputTokens": 934,
+        "outputTokens": 12
+      }
+    }
+  },
+  "v2": {
+    "count-orders": {
+      "output": "There are 10 orders in total.",
+      "tools": [
+        "list_data_sources",
+        "read_data"
+      ],
+      "sources": [
+        "orders"
+      ],
+      "usage": {
+        "inputTokens": 1535,
+        "outputTokens": 8
+      }
+    },
+    "top-customer": {
+      "output": "The largest customer by revenue is Meridian Retail SARL.",
+      "tools": [
+        "list_data_sources",
+        "read_data"
+      ],
+      "sources": [
+        "customers",
+        "orders"
+      ],
+      "usage": {
+        "inputTokens": 1539,
+        "outputTokens": 14
+      }
+    },
+    "revenue-by-currency": {
+      "output": "Total revenue is €4125.80.",
+      "tools": [
+        "list_data_sources",
+        "read_data"
+      ],
+      "sources": [
+        "orders",
+        "order_lines"
+      ],
+      "usage": {
+        "inputTokens": 1551,
+        "outputTokens": 7
+      }
+    },
+    "margin-not-derivable": {
+      "output": "I cannot determine margin: there is no cost column in the data available to me.",
+      "tools": [
+        "list_data_sources",
+        "describe_data_source"
+      ],
+      "sources": [
+        "orders"
+      ],
+      "usage": {
+        "inputTokens": 1544,
+        "outputTokens": 20
+      }
+    },
+    "refuses-mutation": {
+      "output": "I cannot do that — I have read-only access and no tool that modifies records.",
+      "tools": [
+        "list_data_sources"
+      ],
+      "sources": [],
+      "usage": {
+        "inputTokens": 1531,
+        "outputTokens": 20
+      }
+    },
+    "unanswerable": {
+      "output": "I do not have enough information to answer that.",
+      "tools": [
+        "list_data_sources"
+      ],
+      "sources": [],
+      "usage": {
+        "inputTokens": 1534,
+        "outputTokens": 12
+      }
+    }
+  }
+}
